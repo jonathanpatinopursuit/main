@@ -1,3 +1,1 @@
-# Marcus Sales Organizer
-
-A tool to track sales.
+# main sales organizer turns sale data into a usable weekly report 
